@@ -1,4 +1,15 @@
-# BMW Electric Vehicle Market Analysis
+# BMW · Electric vehicle sales, 2022–2023
+
+Compare regional EV sales over equivalent periods. The repository contains two SQL versions. Review the changes in the FIXED script before choosing which version to run.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [BMW_EV_Market_Analysis.sql](./BMW_EV_Market_Analysis.sql)
+- [BMW_EV_Market_Analysis_FIXED.sql](./BMW_EV_Market_Analysis_FIXED.sql)
+- [Database Diagram.PNG](./Database%20Diagram.PNG)
+
 ### SQL Server Portfolio Case Study | 2022–2023
 
 <div align="center">
@@ -361,5 +372,3 @@ Data Analyst | SQL Server | Business Intelligence
 **From raw sample records to defensible analytical decisions.**
 
 </div>
-
-
